@@ -31,7 +31,7 @@ pipelines are kept in [`legacy/`](legacy/) and documented in
 | Control fold (Jan + Jul 2025) | **348.3 s** RMSE, 262.8 s on the clean lane (labels <= 20,000 s) |
 | Selection fold (Apr + Oct 2025) | 216.1 s RMSE, 210.1 s on the clean lane |
 | External data | None |
-| Runtime | About 4 h 45 on a Kaggle T4 GPU, 17 min without CatBoost |
+| Runtime | About 4.8 h on a Kaggle T4 GPU, 17 min without CatBoost |
 
 ## 1. What the label really is
 
@@ -242,7 +242,7 @@ python src/cooccur.py --data data                 # arrival/departure co-occurre
 │   ├── prc_taxiout.py             # diagnostics on the labels
 │   └── cooccur.py                 # co-occurrence test of the date-rollover bug
 ├── notebooks/
-│   ├── 01_eda_corruption.ipynb    # earlier figures: off-block bias, substitution rate
+│   ├── 01_eda_corruption.ipynb    # earlier figures: off-block bias, substitution rate (needs the challenge data, saved without outputs)
 │   ├── 02_ablations.ipynb         # earlier figures: version history
 │   └── 03_kaggle_taxiout_general.ipynb   # final pipeline as a Kaggle notebook
 ├── results/versions.md            # experiment log, all campaigns
